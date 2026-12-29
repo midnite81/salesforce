@@ -44,7 +44,7 @@ class Client
      */
     public function get($url, $headers = null)
     {
-        $request = $this->guzzle->get($url, $headers);
+        $request = $this->guzzle->get($url, $headers ?? []);
 
         return $request;
     }

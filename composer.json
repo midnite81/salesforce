@@ -10,7 +10,7 @@
         }
     ],
     "require": {
-        "guzzlehttp/guzzle": "^6.3",
+        "guzzlehttp/guzzle": "^7.19.1",
         "laravel/framework" : ">=5.0"
     },
     "autoload": {
